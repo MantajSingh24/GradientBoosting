@@ -8,25 +8,25 @@ The notebook walks through the full workflow of building, training, and evaluati
 
 In this project, I:
 
-Generated a synthetic regression dataset
+--Generated a synthetic regression dataset
 
-Trained an XGBoost regression model
+--Trained an XGBoost regression model
 
-Evaluated performance using:
+--Evaluated performance using:
 
-Mean Squared Error (MSE)
+--Mean Squared Error (MSE)
 
-R² Score
+--R² Score
 
 Visualized:
 
-Actual vs predicted values after each boosting round
+--Actual vs predicted values after each boosting round
 
-How error decreases as boosting rounds increase
+--How error decreases as boosting rounds increase
 
-Logged results for each boosting iteration (1–10 rounds)
+--Logged results for each boosting iteration (1–10 rounds)
 
-This makes the project a simple but clear demonstration of how boosting gradually improves predictive power.
+--This makes the project a simple but clear demonstration of how boosting gradually improves predictive power.
 
 🔧 Tech Stack & Libraries
 
@@ -48,15 +48,15 @@ Gradient Boosting builds trees sequentially, where each new tree tries to fix th
 
 This project shows:
 
-How predictions evolve after each boosting round
+--How predictions evolve after each boosting round
 
-How residuals shrink
+--How residuals shrink
 
-How metrics improve (higher R², lower MSE)
+--How metrics improve (higher R², lower MSE)
 
-Clear scatter plots comparing predicted vs actual values
+--Clear scatter plots comparing predicted vs actual values
 
-A learning-curve-style trend of model performance over iterations
+--A learning-curve-style trend of model performance over iterations
 
 Great for understanding how boosting works internally.
 
